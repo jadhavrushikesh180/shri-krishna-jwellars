@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Krushna Jewellers</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+        }
+
+        .gold-text {
+            color: #b8860b;
+        }
+
+        .gold-bg {
+            background-color: #b8860b;
+        }
+
+        .gold-border {
+            border-color: #b8860b;
+        }
+
+        .contact-card {
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- ================= HEADER ================= -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+            <div class="flex items-center justify-between h-20">
+
+                <!-- Logo -->
+                <a href="index.html" class="flex flex-col">
+                    <span class="text-2xl md:text-3xl font-bold tracking-widest text-gray-900">
+                       SHRI KRUSHNA
+                    </span>
+
+                    <span class="text-xs tracking-[0.3em] gold-text">
+                        JEWELLERS
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+                    <a href="index.html"
+                       class="hover:text-yellow-700 transition">
+                        Home
+                    </a>
+
+                    <a href="shop.html"
+                       class="hover:text-yellow-700 transition">
+                        Jewellery
+                    </a>
+
+                    <a href="index.html#collections"
+                       class="hover:text-yellow-700 transition">
+                        Collections
+                    </a>
+
+                    <a href="index.html#about"
+                       class="hover:text-yellow-700 transition">
+                        About
+                    </a>
+
+                    <a href="contact.html"
+                       class="gold-text font-semibold border-b-2 border-yellow-700 pb-1">
+                        Contact
+                    </a>
+
+                </nav>
+
+                <!-- Icons -->
+                <div class="flex items-center gap-4">
+
+                    <!-- Search -->
+                    <button
+                        onclick="showMessage('Search feature coming soon.')"
+                        class="text-xl hover:text-yellow-700 transition"
+                        aria-label="Search">
+                        🔍
+                    </button>
+
+                    <!-- Wishlist -->
+                    <button
+                        onclick="showMessage('Wishlist is available as a demo feature.')"
+                        class="text-2xl hover:text-yellow-700 transition"
+                        aria-label="Wishlist">
+                        ♡
+                    </button>
+
+                    <!-- Mobile Menu -->
+                    <button
+                        onclick="toggleMobileMenu()"
+                        class="md:hidden text-2xl"
+                        aria-label="Open menu">
+                        ☰
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav id="mobileMenu"
+                 class="hidden md:hidden pb-5 border-t border-gray-100 pt-4">
+
+                <div class="flex flex-col gap-4 text-sm font-medium">
+
+                    <a href="index.html"
+                       class="hover:text-yellow-700">
+                        Home
+                    </a>
+
+                    <a href="shop.html"
+                       class="hover:text-yellow-700">
+                        Jewellery
+                    </a>
+
+                    <a href="index.html#collections"
+                       class="hover:text-yellow-700">
+                        Collections
+                    </a>
+
+                    <a href="index.html#about"
+                       class="hover:text-yellow-700">
+                        About
+                    </a>
+
+                    <a href="contact.html"
+                       class="gold-text font-semibold">
+                        Contact
+                    </a>
+
+                </div>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= PAGE HERO ================= -->
+    <section class="bg-gray-50 py-20">
+
+        <div class="max-w-5xl mx-auto px-5 text-center">
+
+            <p class="uppercase tracking-[0.3em] text-sm gold-text mb-4">
+                Get In Touch
+            </p>
+
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                Contact  Shri Krushna Jewellers
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-gray-600 text-base md:text-lg leading-relaxed">
+                Have a question about our jewellery collections?
+                Visit our store, call us, or send us an enquiry.
+                Our team will be happy to assist you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT INFORMATION ================= -->
+    <section class="py-16 md:py-20">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Address -->
+                <div class="contact-card bg-white border border-gray-200 rounded-2xl p-7 text-center">
+
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-yellow-50 flex items-center justify-center text-2xl">
+                        📍
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Visit Our Store
+                    </h3>
+
+                    <p class="text-gray-600 leading-relaxed">
+                        Your Store Address<br>
+                        devdurga,karnataka,India<br>
+                    </p>
+
+                </div>
+
+
+                <!-- Phone -->
+                <div class="contact-card bg-white border border-gray-200 rounded-2xl p-7 text-center">
+
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-yellow-50 flex items-center justify-center text-2xl">
+                        📞
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Call Us
+                    </h3>
+
+                    <p class="text-gray-600 mb-4">
+                        Speak with our jewellery team.
+                    </p>
+
+                    <a href="tel:+919008040245"
+                       class="gold-text font-semibold hover:underline">
+                        +91 9008040245
+                    </a>
+
+                </div>
+
+
+                <!-- WhatsApp -->
+                <div class="contact-card bg-white border border-gray-200 rounded-2xl p-7 text-center">
+
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-green-50 flex items-center justify-center text-2xl">
+                        💬
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        WhatsApp
+                    </h3>
+
+                    <p class="text-gray-600 mb-4">
+                        Chat with us about our collections.
+                    </p>
+
+                    <a href="https://wa.me/91 9008040245"
+                       target="_blank"
+                       class="text-green-600 font-semibold hover:underline">
+                        Chat on WhatsApp
+                    </a>
+
+                </div>
+
+
+                <!-- Email -->
+                <div class="contact-card bg-white border border-gray-200 rounded-2xl p-7 text-center">
+
+                    <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-yellow-50 flex items-center justify-center text-2xl">
+                        ✉️
+                    </div>
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Email Us
+                    </h3>
+
+                    <p class="text-gray-600 mb-4">
+                        Send us your questions or feedback.
+                    </p>
+
+                    <a href="mailto:info@krushnajewellers.com"
+                       class="gold-text font-semibold hover:underline break-all">
+                        info@krushnajewellers.com
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= STORE + ENQUIRY ================= -->
+    <section class="bg-gray-50 py-16 md:py-20">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+                <!-- Store Information -->
+                <div>
+
+                    <p class="uppercase tracking-[0.25em] text-sm gold-text mb-3">
+                        Our Store
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        Visit  Krushna Jewellers
+                    </h2>
+
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Discover our jewellery collections in person and
+                        get personalised guidance from our team.
+                        We are happy to help you explore jewellery
+                        that matches your style and occasion.
+                    </p>
+
+
+                    <!-- Opening Hours -->
+                    <div class="bg-white rounded-2xl p-6 border border-gray-200 mb-6">
+
+                        <h3 class="text-xl font-bold mb-5">
+                            Opening Hours
+                        </h3>
+
+                        <div class="space-y-3 text-gray-600">
+
+                            <div class="flex justify-between border-b pb-3">
+                                <span>Monday – Friday</span>
+                                <span class="font-medium text-gray-900">
+                                    10:00 AM – 8:00 PM
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between border-b pb-3">
+                                <span>Saturday</span>
+                                <span class="font-medium text-gray-900">
+                                    10:00 AM – 8:00 PM
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between">
+                                <span>Sunday</span>
+                                <span class="font-medium text-gray-900">
+                                    10:00 AM – 8:00 PM
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Quick Contact -->
+                    <div class="flex flex-wrap gap-4">
+
+                        <a href="tel:+919008040245"
+                           class="gold-bg text-white px-6 py-3 rounded-full font-semibold hover:bg-yellow-700 transition">
+                            📞 Call Us
+                        </a>
+
+                        <a href="https://wa.me/919008040245"
+                           target="_blank"
+                           class="bg-green-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-700 transition">
+                            💬 WhatsApp
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Enquiry Form -->
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-7 md:p-9">
+
+                    <p class="uppercase tracking-[0.25em] text-sm gold-text mb-3">
+                        Enquiry
+                    </p>
+
+                    <h2 class="text-3xl font-bold text-gray-900 mb-3">
+                        Send Us a Message
+                    </h2>
+
+                    <p class="text-gray-600 mb-7">
+                        Have a question? Fill out the form and
+                        we'll get back to you.
+                    </p>
+
+
+                    <form onsubmit="submitEnquiry(event)" class="space-y-5">
+
+                        <!-- Name -->
+                        <div>
+
+                            <label for="name"
+                                   class="block text-sm font-semibold mb-2">
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none focus:border-yellow-600 focus:ring-1 focus:ring-yellow-600 transition">
+
+                        </div>
+
+
+                        <!-- Phone -->
+                        <div>
+
+                            <label for="phone"
+                                   class="block text-sm font-semibold mb-2">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none focus:border-yellow-600 focus:ring-1 focus:ring-yellow-600 transition">
+
+                        </div>
+
+
+                        <!-- Email -->
+                        <div>
+
+                            <label for="email"
+                                   class="block text-sm font-semibold mb-2">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none focus:border-yellow-600 focus:ring-1 focus:ring-yellow-600 transition">
+
+                        </div>
+
+
+                        <!-- Message -->
+                        <div>
+
+                            <label for="message"
+                                   class="block text-sm font-semibold mb-2">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="How can we help you?"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl outline-none resize-none focus:border-yellow-600 focus:ring-1 focus:ring-yellow-600 transition"></textarea>
+
+                        </div>
+
+
+                        <!-- Submit -->
+                        <button
+                            type="submit"
+                            class="w-full gold-bg text-white py-3.5 rounded-xl font-semibold hover:bg-yellow-700 transition">
+
+                            Send Enquiry
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAP SECTION ================= -->
+    <section class="py-16">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+            <div class="text-center mb-10">
+
+                <p class="uppercase tracking-[0.25em] text-sm gold-text mb-3">
+                    Find Us
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Our Store Location
+                </h2>
+
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Visit our store to explore our jewellery collections
+                    and speak with our team.
+                </p>
+
+            </div>
+
+
+            <!-- Google Maps Placeholder -->
+            <div class="rounded-2xl overflow-hidden border border-gray-200 shadow-sm">
+
+                   <iframe 
+                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3637.784798390043!2d76.934496!3d16.417260499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc8390017603e97%3A0xc2075ff616d1377f!2sShri%20Krishna%20Jewellers!5e1!3m2!1sen!2sin!4v1791391151633!5m2!1sen!2sin"
+                    width="600" 
+                    height="450" 
+                   style="border:0;"
+                    allowfullscreen=""
+                     loading="lazy"
+                      referrerpolicy="strict-origin-when-cross-origin">
+               
+
+            </div>
+
+            <div class="text-center mt-6">
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Krushna+Jewellers+Devdurga+Karnataka"
+                    target="_blank"
+                    class="inline-block border border-gray-900 px-7 py-3 rounded-full font-semibold hover:bg-gray-900 hover:text-white transition">
+
+                    📍 Get Directions
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+    <section class="bg-gray-900 text-white py-16">
+
+        <div class="max-w-4xl mx-auto px-5 text-center">
+
+            <p class="uppercase tracking-[0.3em] text-sm text-yellow-500 mb-4">
+              SHRI Krushna Jewellers
+            </p>
+
+            <h2 class="text-3xl md:text-5xl font-bold mb-5">
+                Let's Talk Jewellery
+            </h2>
+
+            <p class="text-gray-300 max-w-2xl mx-auto mb-8 leading-relaxed">
+                Explore our collections, visit our store,
+                or contact us for personalised guidance.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+
+                <a
+                    href="shop.html"
+                    class="bg-white text-gray-900 px-7 py-3 rounded-full font-semibold hover:bg-gray-100 transition">
+
+                    Explore Jewellery
+
+                </a>
+
+                <a
+                    href="https://wa.me/919999999999"
+                    target="_blank"
+                    class="bg-green-600 text-white px-7 py-3 rounded-full font-semibold hover:bg-green-700 transition">
+
+                    WhatsApp Us
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-black text-gray-300">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                <!-- Brand -->
+                <div>
+
+                    <h3 class="text-2xl font-bold text-white tracking-widest mb-2">
+                        KRUSHNA
+                    </h3>
+
+                    <p class="text-sm tracking-[0.25em] gold-text mb-5">
+                        JEWELLERS
+                    </p>
+
+                    <p class="text-gray-400 leading-relaxed">
+                        Discover timeless jewellery designed
+                        to celebrate your special moments.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h4 class="text-white font-semibold text-lg mb-5">
+                        Quick Links
+                    </h4>
+
+                    <ul class="space-y-3">
+
+                        <li>
+                            <a href="index.html"
+                               class="hover:text-yellow-500 transition">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html"
+                               class="hover:text-yellow-500 transition">
+                                Jewellery
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#collections"
+                               class="hover:text-yellow-500 transition">
+                                Collections
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="index.html#about"
+                               class="hover:text-yellow-500 transition">
+                                About Us
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                               class="hover:text-yellow-500 transition">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Collections -->
+                <div>
+
+                    <h4 class="text-white font-semibold text-lg mb-5">
+                        Collections
+                    </h4>
+
+                    <ul class="space-y-3">
+
+                        <li>Gold Jewellery</li>
+                        <li>Diamond Jewellery</li>
+                        <li>Rings</li>
+                        <li>Earrings</li>
+                        <li>Necklaces</li>
+                        <li>Bridal Jewellery</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Contact -->
+                <div>
+
+                    <h4 class="text-white font-semibold text-lg mb-5">
+                        Contact
+                    </h4>
+
+                    <ul class="space-y-4">
+
+                        <li>
+                            📍 Devdurga ,  Maharastra
+                        </li>
+
+                        <li>
+                            📞
+                            <a href="tel:+919008040245"
+                               class="hover:text-yellow-500">
+                                +91 9008040245
+                            </a>
+                        </li>
+
+                        <li>
+                            ✉️
+                            <a href="mailto:info@krushnajewellers.com"
+                               class="hover:text-yellow-500">
+                                info@krushnajewellers.com
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Bottom Footer -->
+        <div class="border-t border-gray-800">
+
+            <div class="max-w-7xl mx-auto px-5 lg:px-8 py-5">
+
+                <div class="flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-gray-500">
+
+                    <p>
+                        © 2026 Krushna Jewellers. All Rights Reserved.
+                    </p>
+
+                    <p>
+                        Jewellery • Elegance • Trust
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+
+        // Mobile Menu
+        function toggleMobileMenu() {
+
+            const menu = document.getElementById("mobileMenu");
+
+            menu.classList.toggle("hidden");
+
+        }
+
+
+        // Demo Search / Wishlist Message
+        function showMessage(message) {
+
+            alert(message);
+
+        }
+
+
+        // Enquiry Form
+        function submitEnquiry(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value;
+
+            alert(
+                "Thank you, " + name +
+                "! Your enquiry has been received. We will contact you soon."
+            );
+
+            event.target.reset();
+
+        }
+
+    </script>
+
+</body>
+</html>
